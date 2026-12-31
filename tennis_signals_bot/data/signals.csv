@@ -1,5 +1,7 @@
 ts,tour,tournament,surface,commence_time,player_a,player_b,pick,p_model,kalshi_prob,odds,edge_pct,kelly_pct,stake,volume,event_ticker
-2026-12-31T18:04:33.510479+00:00,WTA,WTA Brisbane Qualification,Hard,2027-01-01T04:10:00Z,Oleksandra Oliynykova,Olivia Gadecki,Oleksandra Oliynykova,0.655,0.345,2.9,89.5,47.2,13.96,1292.39,KXWTAMATCH-26DEC31OLIGAD
-2026-12-31T18:04:33.510479+00:00,WTA,WTA Brisbane Qualification,Hard,2027-01-01T03:00:00Z,Anastasia Zakharova,Irina-Camelia Begu,Irina-Camelia Begu,0.414,0.294,3.4,40.8,17.0,5.02,998.38,KXWTAMATCH-26DEC31ZAKBEG
-2026-12-31T18:04:33.510479+00:00,ATP,ATP (Kalshi),Hard,2027-01-01T13:10:00Z,Jerome Kym,Hubert Hurkacz,Jerome Kym,0.393,0.315,3.18,24.9,11.4,3.38,3618.35,KXATPMATCH-27JAN01HURKYM
-2026-12-31T18:04:33.510479+00:00,WTA,WTA Brisbane Qualification,Hard,2027-01-01T05:20:00Z,Jil Teichmann,Katarzyna Kawa,Katarzyna Kawa,0.431,0.397,2.52,8.8,5.8,1.71,1145.05,KXWTAMATCH-26DEC31TEIKAW
+2026-12-31T23:50:18.998368+00:00,WTA,WTA Brisbane Qualification,Hard,2027-01-01T04:10:00Z,Oleksandra Oliynykova,Olivia Gadecki,Oleksandra Oliynykova,0.655,0.325,3.08,101.4,48.8,14.43,3431.59,KXWTAMATCH-26DEC31OLIGAD
+2026-12-31T23:50:18.998368+00:00,WTA,WTA Brisbane Qualification,Hard,2027-01-01T03:00:00Z,Kayla Day,Jodie Burrage,Jodie Burrage,0.583,0.386,2.59,50.8,32.0,9.46,2208.16,KXWTAMATCH-26DEC31BURDAY
+2026-12-31T23:50:18.998368+00:00,WTA,WTA Brisbane Qualification,Hard,2027-01-01T03:00:00Z,Anastasia Zakharova,Irina-Camelia Begu,Irina-Camelia Begu,0.414,0.294,3.4,40.8,17.0,5.02,6722.84,KXWTAMATCH-26DEC31ZAKBEG
+2026-12-31T23:50:18.998368+00:00,ATP,ATP (Kalshi),Hard,2027-01-01T13:10:00Z,Jerome Kym,Hubert Hurkacz,Jerome Kym,0.393,0.315,3.18,24.9,11.4,3.38,3696.79,KXATPMATCH-27JAN01HURKYM
+2026-12-31T23:50:18.998368+00:00,ATP,ATP (Kalshi),Hard,2027-01-02T06:10:00Z,Holger Rune,Flavio Cobolli,Holger Rune,0.631,0.587,1.7,7.5,10.7,3.17,532.84,KXATPMATCH-27JAN01COBRUN
+2026-12-31T23:50:18.998368+00:00,WTA,WTA Brisbane Qualification,Hard,2027-01-01T05:20:00Z,Jil Teichmann,Katarzyna Kawa,Katarzyna Kawa,0.431,0.407,2.46,6.1,4.2,1.24,1622.84,KXWTAMATCH-26DEC31TEIKAW
