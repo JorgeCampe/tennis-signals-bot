@@ -724,5 +724,5 @@ id,opened_ts,tour,tournament,surface,commence_time,player_a,player_b,pick,model_
 723,2026-11-19T19:24:49.695876+00:00,ATP,ATP World Tour Finals,Hard,2026-11-17T13:30:00Z,Flavio Cobolli,Carlos Alcaraz,Carlos Alcaraz,0.876,0.811,1.23,8.0,34.4,5.04,won,2026-11-20T17:42:32.269029+00:00,1.16,1.191,3.3
 724,2026-11-21T14:52:26.951956+00:00,WTA,Billie Jean King Cup Qualifiers Round,Hard,2026-11-21T16:45:00Z,Diane Parry,Storm Hunter,Diane Parry,0.62,0.527,1.9,17.6,19.6,2.46,void,2026-11-27T00:25:18.469170+00:00,0.0,,
 725,2026-11-22T01:03:20.207306+00:00,WTA,Billie Jean King Cup Qualifiers Round,Hard,2026-11-22T10:20:00Z,Lanlana Tararudee,Viktorija Golubic,Viktorija Golubic,0.549,0.457,2.19,20.1,16.9,1.86,void,2026-11-27T18:49:37.607832+00:00,0.0,2.589,
-726,2026-12-31T10:30:11.505625+00:00,WTA,WTA (Kalshi),Hard,2027-01-01T12:00:00Z,Maja Chwalinska,Belinda Bencic,Belinda Bencic,0.67,0.637,1.57,5.3,9.3,1.37,open,,,1.547,
-727,2026-12-31T23:50:18.198980+00:00,ATP,ATP (Kalshi),Hard,2027-01-02T06:10:00Z,Holger Rune,Flavio Cobolli,Holger Rune,0.631,0.587,1.7,7.5,10.7,1.58,open,,,,
+726,2026-12-31T10:30:11.505625+00:00,WTA,WTA (Kalshi),Hard,2027-01-01T12:00:00Z,Maja Chwalinska,Belinda Bencic,Belinda Bencic,0.67,0.637,1.57,5.3,9.3,1.37,open,,,1.621,
+727,2026-12-31T23:50:18.198980+00:00,ATP,ATP (Kalshi),Hard,2027-01-02T06:10:00Z,Holger Rune,Flavio Cobolli,Holger Rune,0.631,0.587,1.7,7.5,10.7,1.58,open,,,1.732,
