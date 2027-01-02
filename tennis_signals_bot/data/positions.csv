@@ -729,6 +729,13 @@ id,opened_ts,tour,tournament,surface,commence_time,player_a,player_b,pick,model_
 728,2027-01-01T14:50:17.793158+00:00,WTA,WTA (Kalshi),Hard,2027-01-02T02:10:00Z,Elizabeth Mandlik,Veronika Erjavec,Veronika Erjavec,0.599,0.447,2.24,33.8,27.4,1.79,lost,2027-01-02T02:29:31.441372+00:00,-1.79,2.236,0.2
 729,2027-01-01T21:38:04.363399+00:00,ATP,ATP Brisbane Qualification,Hard,2027-01-02T03:00:00Z,Zachary Svajda,Grigor Dimitrov,Grigor Dimitrov,0.659,0.577,1.73,14.2,19.4,2.88,won,2027-01-02T09:32:06.519165+00:00,2.1,1.703,1.6
 730,2027-01-02T02:29:31.441372+00:00,WTA,WTA (Kalshi),Hard,2027-01-02T05:00:00Z,Clara Tauson,Elisabetta Cocciaretto,Clara Tauson,0.596,0.477,2.1,24.9,22.7,1.99,open,,,,
-731,2027-01-02T02:29:31.441372+00:00,WTA,WTA (Kalshi),Hard,2027-01-03T09:30:00Z,Emma Raducanu,Talia Gibson,Talia Gibson,0.49,0.447,2.24,9.6,7.7,1.13,open,,,2.187,
+731,2027-01-02T02:29:31.441372+00:00,WTA,WTA (Kalshi),Hard,2027-01-03T09:30:00Z,Emma Raducanu,Talia Gibson,Talia Gibson,0.49,0.447,2.24,9.6,7.7,1.13,open,,,2.236,
 732,2027-01-02T02:29:31.441372+00:00,ATP,ATP (Kalshi),Hard,2027-01-02T10:40:00Z,Stefanos Tsitsipas,Jiri Lehecka,Jiri Lehecka,0.696,0.646,1.55,7.6,13.9,2.01,open,,,1.547,
-733,2027-01-02T09:32:06.519165+00:00,ATP,ATP Brisbane Qualification,Hard,2027-01-03T03:00:00Z,Lloyd Harris,Grigor Dimitrov,Grigor Dimitrov,0.758,0.567,1.76,33.7,44.2,2.93,open,,,,
+733,2027-01-02T09:32:06.519165+00:00,ATP,ATP Brisbane Qualification,Hard,2027-01-03T03:00:00Z,Lloyd Harris,Grigor Dimitrov,Grigor Dimitrov,0.758,0.567,1.76,33.7,44.2,2.93,open,,,1.763,
+734,2027-01-02T16:49:28.521389+00:00,ATP,ATP Brisbane Qualification,Hard,2027-01-03T03:00:00Z,Jacob Fearnley,Benjamin Bonzi,Benjamin Bonzi,0.701,0.457,2.19,53.2,44.8,1.87,open,,,,
+735,2027-01-02T16:49:28.521389+00:00,ATP,ATP Brisbane Qualification,Hard,2027-01-03T07:00:00Z,Otto Virtanen,Ethan Quinn,Ethan Quinn,0.599,0.437,2.29,37.1,28.8,1.72,open,,,,
+736,2027-01-02T16:49:28.521389+00:00,ATP,ATP (Kalshi),Hard,2027-01-03T05:00:00Z,Jerome Kym,Yannick Hanfmann,Yannick Hanfmann,0.609,0.457,2.19,33.3,28.1,1.87,open,,,,
+737,2027-01-02T16:49:28.521389+00:00,WTA,WTA Brisbane,Hard,2027-01-03T04:00:00Z,Emerson Jones,Cristina Bucsa,Cristina Bucsa,0.608,0.498,2.01,22.2,22.0,2.2,open,,,,
+738,2027-01-02T16:49:28.521389+00:00,ATP,ATP Hong Kong Qualification,Hard,2027-01-03T09:20:00Z,Lorenzo Sonego,Rei Sakamoto,Lorenzo Sonego,0.631,0.537,1.86,17.3,20.1,2.59,open,,,,
+739,2027-01-02T16:49:28.521389+00:00,WTA,WTA (Kalshi),Hard,2027-01-03T12:00:00Z,Victoria Mboko,Elisabetta Cocciaretto,Victoria Mboko,0.814,0.705,1.42,15.4,36.9,5.29,open,,,,
+740,2027-01-02T16:49:28.521389+00:00,ATP,ATP (Kalshi),Hard,2027-01-03T13:10:00Z,Flavio Cobolli,Felix Auger-Aliassime,Felix Auger-Aliassime,0.708,0.617,1.62,14.8,23.8,3.54,open,,,,
